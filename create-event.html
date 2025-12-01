@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Create a new beach cleanup event">
+    <title>Create Event — ShoreSquad</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="brand"><a href="index.html" style="color:inherit;text-decoration:none">ShoreSquad</a></h1>
+        <nav aria-label="Main navigation">
+          <ul class="nav">
+            <li><a href="index.html#map">Map</a></li>
+            <li><a href="index.html#events">Cleanups</a></li>
+            <li><a href="index.html#weather">Weather</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" id="main">
+      <section class="create-event-section">
+        <h2>Create Beach Cleanup Event</h2>
+        <p class="subtitle">Rally your crew and plan the next cleanup!</p>
+        
+        <form id="createEventForm" class="event-form" novalidate>
+          <div class="form-group">
+            <label for="eventName">Event Name <span class="required">*</span></label>
+            <input type="text" id="eventName" name="eventName" required placeholder="e.g., Sunset Beach Cleanup">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="eventDate">Date <span class="required">*</span></label>
+              <input type="date" id="eventDate" name="eventDate" required>
+            </div>
+
+            <div class="form-group">
+              <label for="eventTime">Time <span class="required">*</span></label>
+              <input type="time" id="eventTime" name="eventTime" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="eventLocation">Location <span class="required">*</span></label>
+            <input type="text" id="eventLocation" name="eventLocation" required placeholder="e.g., Santa Monica Beach">
+            <small>Try to be specific (address or landmark)</small>
+          </div>
+
+          <div class="form-group">
+            <label for="eventDescription">Description (optional)</label>
+            <textarea id="eventDescription" name="eventDescription" rows="4" placeholder="Add details about what to bring, meeting point, etc."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="eventOrganizer">Organizer Name</label>
+            <input type="text" id="eventOrganizer" name="eventOrganizer" placeholder="Your name or group">
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Create Event</button>
+            <a href="index.html" class="btn">Cancel</a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> ShoreSquad — Powered by community</small>
+      </div>
+    </footer>
+
+    <script src="js/create-event.js" defer></script>
+  </body>
+</html>
